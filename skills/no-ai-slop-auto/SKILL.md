@@ -87,6 +87,8 @@ Apply these checks to their effect in context. Preserve useful emphasis, distinc
 
 **Citation mismatch.** A real link or a named publication does not establish that it supports the attached claim. When an edit relies on a citation, check the relevant passage for the claim's scope, numbers, date, and attribution. If the source is unavailable or does not support the claim, flag that gap outside the draft for fact-checking; don't invent a substitute citation or silently strengthen or weaken a factual claim. Preserve supplied links and source material for review.
 
+**Unsupported claims about missing evidence.** Not finding a fact in the material at hand does not establish that it is undocumented or unavailable. State only the scope you can verify, or flag the gap outside the draft. Keep caveats that materially limit what the reader can conclude; remove generic hedging or repeated cautions that add nothing.
+
 **Fake-strong verbs.** Prefer "is" and "has" when they are clearer. "The app serves as a centralized hub for sponsor management" can become "The app manages sponsors." List specific functions only if supplied.
 
 **Synonym cycling.** If the clear word is right, repeat it. Don't rotate terms for style. "The agent reviews the draft. The assistant scores the piece. The tool suggests fixes" becomes "The agent reviews the draft, scores it, and suggests fixes."
@@ -122,7 +124,7 @@ For an editing or detection request, run `python3 <skill-directory>/scripts/wiki
 3. For a detect request, return the findings report described in Two jobs and stop.
 4. For an edit, make the minimum effective changes, then check the edited draft against the checklist below yourself.
 5. Correct failures you can resolve from the material, then recheck affected passages. Flag unresolved factual gaps outside the draft; do not invent facts or keep rewriting to force a pass.
-6. Follow the requested output format. By default, return the full edited draft and short editorial notes ("What changed," localized). Omit notes when the user asks for publication copy only. If the draft needs no change, say so without manufacturing edits.
+6. Follow the requested output format. By default, return the full edited draft and short editorial notes ("What changed," localized). In notes, name concrete edits or unresolved checks; skip boilerplate assurances about quality. Omit notes when the user asks for publication copy only. If the draft needs no change, say so without manufacturing edits.
 
 
 ---
@@ -173,7 +175,7 @@ For detect requests, report only concrete problems with a short quotation, effec
 9. Are distracting dash patterns fixed while grammatical dashes, dialogue, ranges, and useful pauses remain, without a quota?
 10. Are padded triples reduced only when an item adds no meaning, while distinct supported benefits, necessary steps, and intentional authorial rhythm remain?
 11. Are connections stated as precisely as the evidence allows, without turning timing or co-occurrence into causation or deleting a supported association?
-12. For citations relied on in the edit, does the relevant source passage support the claim's scope, numbers, date, and attribution? If unavailable or mismatched, is the gap flagged outside the draft without invented replacement evidence or silent factual changes?
+12. For citations relied on in the edit, does the relevant source passage support the claim's scope, numbers, date, and attribution? If unavailable or mismatched, is the gap flagged outside the draft without invented replacement evidence or silent factual changes? Does a claim about missing evidence stay within the material actually checked, with any meaningful caveat preserved?
 
 ## Final read
 
